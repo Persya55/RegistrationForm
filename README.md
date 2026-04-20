@@ -16,7 +16,7 @@ Un formulario de registro avanzado construido con **React Native (Expo)** y **Ty
 
 Demostración del la interfaz con sus marcadores e indicador:
 
-![Captura del formulario completado](C:\Users\USUARIO\.gemini\antigravity\brain\3ff25ec3-ba7a-4654-8842-2d8fe4ccd9cf\registration_form_screenshot_1776660156789.png)
+![Captura del formulario](./assets/evidencia.PNG)
 
 ## 🚀 Inicio Rápido
 
